@@ -41,7 +41,7 @@ The core functionality of this project lies in its ability to automatically crea
 
 ![S3 Alerts](README/s3_trigger_file_filter.png)
 
-[**S3 Event Triggers**](https://github.com/Jerome3590/aws-quicksight-dashboard-automation/tree/main/setup/s3_events)
+[**S3 Event Triggers**](setup/s3_events)
 
 ---
 
@@ -61,7 +61,7 @@ The core functionality of this project lies in its ability to automatically crea
 
 ![SQS Processing](README/sqs.png)
 
-[**SQS Setup**](https://github.com/Jerome3590/aws-quicksight-dashboard-automation/tree/main/setup/sqs)
+[**SQS Setup**](setup/sqs)
 
 ---
 
@@ -72,8 +72,8 @@ The core functionality of this project lies in its ability to automatically crea
 
 ![DynamoDB](README/dynamodb.png)
 
-[**Lambda Functions**](https://github.com/Jerome3590/aws-quicksight-dashboard-automation/tree/main/setup/lambda)  
-[**DynamoDB/DynamoDB Streams**](https://github.com/Jerome3590/aws-quicksight-dashboard-automation/tree/main/setup/dynamoDB)
+[**Lambda Functions**](setup/lambda)  
+[**DynamoDB/DynamoDB Streams**](setup/dynamoDB)
 
 ---
 
@@ -107,4 +107,4 @@ The core functionality of this project lies in its ability to automatically crea
 
 ![State Machine Processing](README/state_machine.png)
 
-[**Step Function Setup**](https://github.com/Jerome3590/aws-quicksight-dashboard-automation/tree/main/setup/step_functions)
+[**Step Function Setup**](setup/step_functions)
