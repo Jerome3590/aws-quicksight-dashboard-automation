@@ -62,3 +62,5 @@ setup/dashboard_definition/tmp/*
 dashboard_definition_testing/tmp/*
 
 
+.secrets/
+**/.secrets/
